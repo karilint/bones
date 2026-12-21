@@ -1,4 +1,4 @@
-FROM nginx:alpine@sha256:df221db836e1754089190208cee7eeda94f233197056426eda74a43ab1abeac2
+FROM nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 
 COPY ./default.conf /etc/nginx/templates/default.conf.template
 COPY ./certs /certs
